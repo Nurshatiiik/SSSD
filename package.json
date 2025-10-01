@@ -1,0 +1,14 @@
+{
+  "name": "vuln-demo-js",
+  "version": "1.0.0",
+  "description": "Demo project showing common issues (error leakage, hardcoded secrets, unsafe deserialization) and fixes.",
+  "main": "app_fixed.js",
+  "scripts": {
+    "start:vuln": "NODE_ENV=development node app_vuln.js",
+    "start:fixed": "NODE_ENV=production node app_fixed.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
